@@ -1,0 +1,16 @@
+[
+  {
+    "Id": 1,
+    "Category": "Food",
+    "Description": "Lunch",
+    "Amount": 150.50,
+    "Date": "2026-12-20T00:00:00+05:30"
+  },
+  {
+    "Id": 2,
+    "Category": "travel",
+    "Description": "bus ticket",
+    "Amount": 500,
+    "Date": "2026-12-20T00:00:00+05:30"
+  }
+]
